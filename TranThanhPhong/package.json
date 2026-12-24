@@ -1,0 +1,13 @@
+{
+  "name": "tranthanhphong-studio-web",
+  "version": "1.0.0",
+  "description": "Personal Studio & Custom Tool/Bot/Web Service Website — Trần Thanh Phong",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
